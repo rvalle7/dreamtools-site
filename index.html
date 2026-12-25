@@ -123,10 +123,13 @@ h2{font-size:clamp(46px,7.2vw,88px);margin-bottom:18px}
 .tool a{font-size:14px;color:var(--acc);text-decoration:none;font-weight:600}
 .tool .tnote{font:600 14px Barlow,system-ui,sans-serif;color:var(--acc)}
 .tool .st{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#7fd1a8;font-weight:600}
-.tool.natal{text-decoration:none;color:inherit;min-height:340px;justify-content:flex-end;border-color:#ffc86155;background:linear-gradient(180deg,rgba(13,12,38,.05) 0%,rgba(13,12,38,.45) 42%,rgba(13,12,38,.95) 74%),url(media/img/natal-capa.jpg) center 30%/cover;box-shadow:0 0 0 1px #ffc86122,0 20px 60px -30px #ffc86155;transition:transform .3s,box-shadow .3s,border-color .3s}
+.tool.natal{text-decoration:none;color:inherit;padding:0;overflow:hidden;gap:0;border-color:#ffc86155;background:linear-gradient(180deg,#1a1840,#0d0c26);box-shadow:0 0 0 1px #ffc86122,0 20px 60px -30px #ffc86155;transition:transform .3s,box-shadow .3s,border-color .3s}
 .tool.natal:hover{transform:translateY(-3px);border-color:#ffc861aa;box-shadow:0 0 0 1px #ffc86155,0 26px 70px -24px #ffc86188}
-.tool.natal h3{font-family:"Great Vibes",cursive;font-style:normal;font-weight:400;font-size:44px;color:#ffd58a;text-shadow:0 2px 18px #000a}
-.tool.natal p{color:#e8e2d6}
+.tool.natal img{width:100%;aspect-ratio:1200/630;object-fit:cover;display:block;transition:transform .6s}
+.tool.natal:hover img{transform:scale(1.04)}
+.tool.natal .nb{padding:18px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tool.natal h3{font-family:"Great Vibes",cursive;font-style:normal;font-weight:400;font-size:38px;line-height:1.05;color:#ffd58a}
+.tool.natal p{color:#d9d3e6;flex:1}
 .tool.natal .tnote{color:#ffc861}
 .xmas{margin-top:22px;display:inline-flex;align-items:center;gap:14px;padding:8px 18px 8px 8px;border-radius:99px;text-decoration:none;color:#fff6e6;background:#0d0c26b8;border:1px solid #ffc86166;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 0 0 0 #ffc86155;animation:xglow 2.8s ease-in-out infinite;transition:background .25s,border-color .25s,transform .25s}
 .xmas:hover{background:#1a1840d9;border-color:#ffc861;transform:translateY(-2px)}
@@ -255,12 +258,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   </div>
 
   <div class="tools">
-    <a class="tool natal" href="/Natal2026/" target="_blank" rel="noopener" aria-label="Natal na Casa Torre: cartão de Natal em 3D">
+    <a class="tool natal" href="/Natal2026/" target="_blank" rel="noopener" aria-label="Natal na Casa Torre: cartão de Natal em 3D"><img src="media/img/natal-capa.jpg" alt="" loading="lazy"><div class="nb">
       <div class="st"><span class="pt">Cartão 3D · navegador</span><span class="en">3D card · browser</span></div>
       <h3 class="pt">Natal na Casa Torre</h3><h3 class="en">Christmas at the Tower House</h3>
       <p class="pt">Um cartão de Natal feito todo em código: assista ao filme com trilha, gire em volta da casa, mude a hora do dia, solte fogos e pilote o carro voador até o heliponto.</p>
       <p class="en">A Christmas card made entirely in code: watch the film with music, orbit the house, change the time of day, set off fireworks and fly the flying car to the helipad.</p>
-      <span class="tnote"><span class="pt">Feliz Natal e Próspero Ano Novo</span><span class="en">Merry Christmas and Happy New Year</span> ↗</span></a>
+      <span class="tnote"><span class="pt">Feliz Natal e Próspero Ano Novo</span><span class="en">Merry Christmas and Happy New Year</span> ↗</span></div></a>
     <div class="tool"><div class="ic" style="background:none;padding:0;overflow:hidden"><img src="media/img/noteswin.svg" alt="Notes Win" style="width:44px;height:44px;display:block"></div><div class="st">Windows · iCloud</div><h3>Notes Win</h3>
       <p class="pt">Suas notas do iPhone no Windows: o Apple Notes sincronizado pelo iCloud, com listas ticáveis e cor de fonte, do PC direto para a nuvem, sem servidor no meio.</p>
       <p class="en">Your iPhone notes on Windows: Apple Notes synced through iCloud, with checklists and font colors, straight from your PC to the cloud, no server in between.</p>
