@@ -125,6 +125,19 @@ h2{font-size:clamp(46px,7.2vw,88px);margin-bottom:18px}
 .tool a{font-size:14px;color:var(--acc);text-decoration:none;font-weight:600}
 .tool .tnote{font:600 14px Barlow,system-ui,sans-serif;color:var(--acc)}
 .tool .st{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#7fd1a8;font-weight:600}
+.tool.natal{text-decoration:none;color:inherit;min-height:340px;justify-content:flex-end;border-color:#ffc86155;background:linear-gradient(180deg,rgba(13,12,38,.05) 0%,rgba(13,12,38,.45) 42%,rgba(13,12,38,.95) 74%),url(media/img/natal-capa.jpg) center 30%/cover;box-shadow:0 0 0 1px #ffc86122,0 20px 60px -30px #ffc86155;transition:transform .3s,box-shadow .3s,border-color .3s}
+.tool.natal:hover{transform:translateY(-3px);border-color:#ffc861aa;box-shadow:0 0 0 1px #ffc86155,0 26px 70px -24px #ffc86188}
+.tool.natal h3{font-family:"Great Vibes",cursive;font-style:normal;font-weight:400;font-size:44px;color:#ffd58a;text-shadow:0 2px 18px #000a}
+.tool.natal p{color:#e8e2d6}
+.tool.natal .tnote{color:#ffc861}
+.xmas{margin-top:22px;display:inline-flex;align-items:center;gap:14px;padding:8px 18px 8px 8px;border-radius:99px;text-decoration:none;color:#fff6e6;background:#0d0c26b8;border:1px solid #ffc86166;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 0 0 0 #ffc86155;animation:xglow 2.8s ease-in-out infinite;transition:background .25s,border-color .25s,transform .25s}
+.xmas:hover{background:#1a1840d9;border-color:#ffc861;transform:translateY(-2px)}
+.xmas img{width:74px;height:39px;object-fit:cover;border-radius:99px;flex:none}
+.xmas span{display:flex;flex-direction:column;line-height:1.15}
+.xmas b{font:400 26px "Great Vibes",cursive;color:#ffd58a}
+.xmas small{font-size:12px;letter-spacing:.04em;color:#fff6e6cc}
+.xmas i{font-style:normal;color:#ffc861;font-size:18px;margin-left:4px}
+@keyframes xglow{50%{box-shadow:0 0 26px 2px #ffc86140}}
 .mapcard{position:relative;padding:0;overflow:hidden;gap:0;background:#08090c url(media/img/mapa-bg.jpg) center top/cover no-repeat}
 .mapcard::before{content:"";position:absolute;inset:0;background:linear-gradient(#08090c99 0%,#08090c00 30%,#08090c00 50%,#08090cb3 66%,#08090ce0 100%);pointer-events:none;transition:opacity .3s}
 .mapcard:hover::before{opacity:.75}
@@ -265,6 +278,7 @@ nav{z-index:50}
     <p class="pt">Estúdio de <strong>Rafael G Rebonato do Valle</strong> — motion designer e artista 3D há mais de 30 anos. De Curitiba para agências e marcas nos EUA, Europa, Oriente Médio e América Latina.</p>
     <p class="en">The studio of <strong>Rafael G Rebonato do Valle</strong> — motion designer and 3D artist for 30+ years. From Curitiba, Brazil, to agencies and brands across the US, Europe, the Middle East and Latin America.</p>
     <div class="tags"><span>Motion Design</span><span>3D / CGI</span><span class="pt">Ferramentas p/ Adobe & DaVinci</span><span class="en">Adobe & DaVinci tools</span><span>VR</span><span class="pt">IA aplicada</span><span class="en">Applied AI</span></div>
+    <a class="xmas" href="/Natal2026/" target="_blank" rel="noopener"><img src="media/img/natal-capa.jpg" alt=""><span><b class="pt">Feliz Natal!</b><b class="en">Merry Christmas!</b><small class="pt">Natal na Casa Torre · cartão 3D interativo</small><small class="en">Christmas at the Tower House · interactive 3D card</small></span><i>→</i></a>
   </div>
 </header>
 
@@ -299,6 +313,12 @@ nav{z-index:50}
   </div>
 
   <div class="tools">
+    <a class="tool natal" href="/Natal2026/" target="_blank" rel="noopener" aria-label="Natal na Casa Torre: cartão de Natal em 3D">
+      <div class="st"><span class="pt">Cartão 3D · navegador</span><span class="en">3D card · browser</span></div>
+      <h3 class="pt">Natal na Casa Torre</h3><h3 class="en">Christmas at the Tower House</h3>
+      <p class="pt">Um cartão de Natal feito todo em código: assista ao filme com trilha, gire em volta da casa, mude a hora do dia, solte fogos e pilote o carro voador até o heliponto.</p>
+      <p class="en">A Christmas card made entirely in code: watch the film with music, orbit the house, change the time of day, set off fireworks and fly the flying car to the helipad.</p>
+      <span class="tnote"><span class="pt">Feliz Natal e Próspero Ano Novo</span><span class="en">Merry Christmas and Happy New Year</span> ↗</span></a>
     <div class="tool"><div class="ic" style="background:none;padding:0;overflow:hidden"><img src="media/img/noteswin.svg" alt="Notes Win" style="width:44px;height:44px;display:block"></div><div class="st">Windows · iCloud</div><h3>Notes Win</h3>
       <p class="pt">Suas notas do iPhone no Windows: o Apple Notes sincronizado pelo iCloud, com listas ticáveis e cor de fonte, do PC direto para a nuvem, sem servidor no meio.</p>
       <p class="en">Your iPhone notes on Windows: Apple Notes synced through iCloud, with checklists and font colors, straight from your PC to the cloud, no server in between.</p>
@@ -594,6 +614,6 @@ document.getElementById('yr').textContent=new Date().getFullYear();
 </script>
 <script>window.DT_PCS=["/v2/pc/01.webp", "/v2/pc/02.webp", "/v2/pc/03.webp", "/v2/pc/04.webp", "/v2/pc/05.webp", "/v2/pc/06.webp", "/v2/pc/07.webp", "/v2/pc/08.webp", "/v2/pc/09.webp", "/v2/pc/10.webp", "/v2/pc/11.webp", "/v2/pc/12.webp", "/v2/pc/13.webp", "/v2/pc/15.webp", "/v2/pc/16.webp", "/v2/pc/17.webp", "/v2/pc/18.webp", "/v2/pc/19.webp", "/v2/pc/20.webp", "/v2/pc/21.webp", "/v2/pc/22.webp", "/v2/pc/23.webp", "/v2/pc/24.webp", "/v2/pc/25.webp", "/v2/pc/26.webp", "/v2/pc/27.webp", "/v2/pc/28.webp", "/v2/pc/29.webp", "/v2/pc/30.webp", "/v2/pc/31.webp", "/v2/pc/32.webp", "/v2/pc/33.webp", "/v2/pc/34.webp", "/v2/pc/35.webp", "/v2/pc/36.webp", "/v2/pc/37.webp", "/v2/pc/38.webp", "/v2/pc/39.webp", "/v2/pc/40.webp", "/v2/pc/41.webp", "/v2/pc/43.webp", "/v2/pc/45.webp", "/v2/pc/46.webp", "/v2/pc/47.webp", "/v2/pc/48.webp", "/v2/pc/49.webp", "/v2/pc/50.webp", "/v2/pc/51.webp", "/v2/pc/52.webp", "/v2/pc/53.webp", "/v2/pc/54.webp", "/v2/pc/55.webp", "/v2/pc/56.webp", "/v2/pc/57.webp", "/v2/pc/58.webp", "/v2/pc/59.webp"];</script>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
-<script type="module" src="/v2/space.js?v=202612231759"></script>
+<script type="module" src="/v2/space.js?v=202612250159"></script>
 </body>
 </html>

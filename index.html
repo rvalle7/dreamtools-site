@@ -123,6 +123,19 @@ h2{font-size:clamp(46px,7.2vw,88px);margin-bottom:18px}
 .tool a{font-size:14px;color:var(--acc);text-decoration:none;font-weight:600}
 .tool .tnote{font:600 14px Barlow,system-ui,sans-serif;color:var(--acc)}
 .tool .st{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#7fd1a8;font-weight:600}
+.tool.natal{text-decoration:none;color:inherit;min-height:340px;justify-content:flex-end;border-color:#ffc86155;background:linear-gradient(180deg,rgba(13,12,38,.05) 0%,rgba(13,12,38,.45) 42%,rgba(13,12,38,.95) 74%),url(media/img/natal-capa.jpg) center 30%/cover;box-shadow:0 0 0 1px #ffc86122,0 20px 60px -30px #ffc86155;transition:transform .3s,box-shadow .3s,border-color .3s}
+.tool.natal:hover{transform:translateY(-3px);border-color:#ffc861aa;box-shadow:0 0 0 1px #ffc86155,0 26px 70px -24px #ffc86188}
+.tool.natal h3{font-family:"Great Vibes",cursive;font-style:normal;font-weight:400;font-size:44px;color:#ffd58a;text-shadow:0 2px 18px #000a}
+.tool.natal p{color:#e8e2d6}
+.tool.natal .tnote{color:#ffc861}
+.xmas{margin-top:22px;display:inline-flex;align-items:center;gap:14px;padding:8px 18px 8px 8px;border-radius:99px;text-decoration:none;color:#fff6e6;background:#0d0c26b8;border:1px solid #ffc86166;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 0 0 0 #ffc86155;animation:xglow 2.8s ease-in-out infinite;transition:background .25s,border-color .25s,transform .25s}
+.xmas:hover{background:#1a1840d9;border-color:#ffc861;transform:translateY(-2px)}
+.xmas img{width:74px;height:39px;object-fit:cover;border-radius:99px;flex:none}
+.xmas span{display:flex;flex-direction:column;line-height:1.15}
+.xmas b{font:400 26px "Great Vibes",cursive;color:#ffd58a}
+.xmas small{font-size:12px;letter-spacing:.04em;color:#fff6e6cc}
+.xmas i{font-style:normal;color:#ffc861;font-size:18px;margin-left:4px}
+@keyframes xglow{50%{box-shadow:0 0 26px 2px #ffc86140}}
 .mapcard{position:relative;padding:0;overflow:hidden;gap:0;background:#08090c url(media/img/mapa-bg.jpg) center top/cover no-repeat}
 .mapcard::before{content:"";position:absolute;inset:0;background:linear-gradient(#08090c99 0%,#08090c00 30%,#08090c00 50%,#08090cb3 66%,#08090ce0 100%);pointer-events:none;transition:opacity .3s}
 .mapcard:hover::before{opacity:.75}
@@ -207,6 +220,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
     <p class="pt">Estúdio de <strong>Rafael G Rebonato do Valle</strong> — motion designer e artista 3D há mais de 30 anos. De Curitiba para agências e marcas nos EUA, Europa, Oriente Médio e América Latina.</p>
     <p class="en">The studio of <strong>Rafael G Rebonato do Valle</strong> — motion designer and 3D artist for 30+ years. From Curitiba, Brazil, to agencies and brands across the US, Europe, the Middle East and Latin America.</p>
     <div class="tags"><span>Motion Design</span><span>3D / CGI</span><span class="pt">Ferramentas p/ Adobe & DaVinci</span><span class="en">Adobe & DaVinci tools</span><span>VR</span><span class="pt">IA aplicada</span><span class="en">Applied AI</span></div>
+    <a class="xmas" href="/Natal2026/" target="_blank" rel="noopener"><img src="media/img/natal-capa.jpg" alt=""><span><b class="pt">Feliz Natal!</b><b class="en">Merry Christmas!</b><small class="pt">Natal na Casa Torre · cartão 3D interativo</small><small class="en">Christmas at the Tower House · interactive 3D card</small></span><i>→</i></a>
   </div>
 </header>
 
@@ -241,6 +255,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   </div>
 
   <div class="tools">
+    <a class="tool natal" href="/Natal2026/" target="_blank" rel="noopener" aria-label="Natal na Casa Torre: cartão de Natal em 3D">
+      <div class="st"><span class="pt">Cartão 3D · navegador</span><span class="en">3D card · browser</span></div>
+      <h3 class="pt">Natal na Casa Torre</h3><h3 class="en">Christmas at the Tower House</h3>
+      <p class="pt">Um cartão de Natal feito todo em código: assista ao filme com trilha, gire em volta da casa, mude a hora do dia, solte fogos e pilote o carro voador até o heliponto.</p>
+      <p class="en">A Christmas card made entirely in code: watch the film with music, orbit the house, change the time of day, set off fireworks and fly the flying car to the helipad.</p>
+      <span class="tnote"><span class="pt">Feliz Natal e Próspero Ano Novo</span><span class="en">Merry Christmas and Happy New Year</span> ↗</span></a>
     <div class="tool"><div class="ic" style="background:none;padding:0;overflow:hidden"><img src="media/img/noteswin.svg" alt="Notes Win" style="width:44px;height:44px;display:block"></div><div class="st">Windows · iCloud</div><h3>Notes Win</h3>
       <p class="pt">Suas notas do iPhone no Windows: o Apple Notes sincronizado pelo iCloud, com listas ticáveis e cor de fonte, do PC direto para a nuvem, sem servidor no meio.</p>
       <p class="en">Your iPhone notes on Windows: Apple Notes synced through iCloud, with checklists and font colors, straight from your PC to the cloud, no server in between.</p>

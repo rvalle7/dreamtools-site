@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Natal na Casa Torre</title>
+<meta name="claude:search" content="Cena 3D de Natal feita em código, no navegador: uma casa redonda de concreto com luzinhas, floresta de araucárias, árvore de Natal gigante e um carro voador. A pessoa assiste a um filme de 30 segundos com trilha, explora a cena com o mouse, muda a hora do dia, solta fogos e pilota o carro. Cartão de Natal interativo.">
+<meta name="description" content="Um cartão de Natal em 3D feito em código: a Casa Torre com luzinhas, floresta de araucárias e um carro voador. Assista ao filme, explore a cena e pilote o carro. Feliz Natal e Próspero Ano Novo!">
+<link rel="canonical" href="https://dreamtools.com.br/Natal2026/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dreamtools.com.br/Natal2026/">
+<meta property="og:title" content="Natal na Casa Torre · Feliz Natal e Próspero Ano Novo">
+<meta property="og:description" content="Um cartão de Natal em 3D feito em código: assista ao filme, explore a cena e pilote o carro voador.">
+<meta property="og:image" content="https://dreamtools.com.br/Natal2026/capa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Natal na Casa Torre">
+<meta name="twitter:description" content="Um cartão de Natal em 3D feito em código. Feliz Natal e Próspero Ano Novo!">
+<meta name="twitter:image" content="https://dreamtools.com.br/Natal2026/capa.jpg">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Figtree:wght@400;600&display=swap">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:#141331;color:#fff6e6;font:16px/1.5 Figtree,system-ui,sans-serif;overflow:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:0}
+button,input{font:inherit;color:inherit}button{min-height:44px;padding:0 18px;border:0;border-radius:22px;background:none;cursor:pointer;white-space:nowrap}
+button:focus-visible,input:focus-visible{outline:2px solid #ffc861;outline-offset:2px}
+#abre{position:fixed;inset:0;display:grid;place-content:end center;justify-items:center;text-align:center;padding:24px 20px max(8vh,28px);background:linear-gradient(#0d0c2600 30%,#0d0c26d9);transition:opacity .7s}
+#abre.some,.some{opacity:0;pointer-events:none}
+h1{margin:0;font:400 clamp(44px,8vw,92px)/1 "Great Vibes",cursive;color:#ffd58a;text-shadow:0 2px 24px #0008}
+#abre p{margin:10px 0 20px;max-width:46ch;text-shadow:0 1px 8px #000a}
+.ir{background:#ffc861;color:#2a1503;font-weight:600;padding:0 26px;min-height:50px;border-radius:25px}.ir:hover{background:#ffd98f}.ir[disabled]{background:#fff3;color:#fff;cursor:progress}
+.seg{background:#0d0c2699;color:#fff6e6}
+.lin{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+#barra{position:fixed;left:50%;bottom:max(16px,env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;flex-wrap:wrap;justify-content:center;gap:4px;padding:5px;border-radius:28px;background:#0d0c26c7;transition:opacity .5s;max-width:calc(100vw - 20px)}
+#barra button[aria-pressed=true]{background:#ffc861;color:#2a1503;font-weight:600}#barra button:hover:not([aria-pressed=true]){background:#fff2}
+#hora{display:flex;align-items:center;gap:10px;padding:0 14px;min-height:44px}#hora input{width:min(34vw,190px);accent-color:#ffc861;min-height:44px}#hora output{width:3.2em;font-variant-numeric:tabular-nums}
+#dica{position:fixed;top:14px;left:50%;transform:translateX(-50%);background:#0d0c26b3;padding:8px 16px;border-radius:18px;font-size:15px;transition:opacity .6s;text-align:center;width:max-content;max-width:calc(100vw - 32px)}
+@media(max-width:560px){#barra button{padding:0 13px}#hora input{width:44vw}}
+[hidden]{display:none!important}
+#dt{position:fixed;top:12px;left:14px;z-index:5;display:flex;align-items:center;gap:7px;color:#fff6e6b3;text-decoration:none;font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:6px 10px;border-radius:16px;background:#0d0c2666;transition:color .2s,background .2s}#dt:hover{color:#fff;background:#0d0c26b3}#dt img{height:20px;width:auto;opacity:.85}
+@media(max-width:560px){#dt span{display:none}}
+
+</style></head><body>
+<canvas id="c" tabindex="0" aria-label="Cena 3D: Casa Torre no Natal"></canvas>
+<div id="abre"><h1>Natal na Casa Torre</h1><p id="txt">A casa segue as medidas do projeto original. Luz, céu, floresta e carro voador são desenhados por código, ao vivo, na sua placa de vídeo.</p>
+<div class="lin"><button class="ir" id="ver" disabled>Preparando a cena</button><button class="seg" id="livre" hidden>Explorar direto</button></div></div>
+<a id="dt" href="/" aria-label="Dreamtools"><span>por</span><img src="/mapa/mark-dreamtools.svg" alt="Dreamtools"></a>
+<div id="dica" class="some" role="status"></div>
+<div id="barra" class="some" inert><button id="bFilme" aria-pressed="false">Filme</button><button id="bExp" aria-pressed="false">Explorar</button><button id="bVoo" aria-pressed="false">Pilotar</button>
+<label id="hora" hidden>Hora <input id="hr" type="range" min="0" max="24" step="0.05" value="19.7" aria-label="Hora do dia"><output id="ho"></output></label>
+<button id="bLuz" aria-pressed="true" hidden>Luzinhas</button><button id="bFogos">Soltar fogos</button><button id="bSom" aria-pressed="true">Som</button></div>
+<audio id="som" src="trilha.mp3" preload="auto"></audio>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
+<script type="module" src="js/main.js"></script></body></html>
